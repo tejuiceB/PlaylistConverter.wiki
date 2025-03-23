@@ -118,8 +118,8 @@ Welcome to the PlayList Converter wiki! Here you'll find detailed information ab
 - Bug Reports: bugs@playlistconverter.com
 
 ### Community
-- GitHub Discussions: [Join the conversation](https://github.com/yourusername/PlaylistConverter/discussions)
-- Contributing: See our [Contributing Guide](../CONTRIBUTING.md)
+- Join Discussions: [Join the conversation](https://t.me/+TwGNOCbIKrM5M2I1)
+- Contributing: See our [Contributing Guide](https://github.com/tejuiceB/PlaylistConverter/blob/main/CONTRIBUTING.md)
 - Feature Requests: Submit via GitHub Issues
 
 Need more help? [Create an issue](https://github.com/yourusername/PlaylistConverter/issues) on our GitHub repository.
